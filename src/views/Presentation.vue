@@ -84,7 +84,7 @@
     </div>
     <div class="px-4 py-8 md:py-12 max-w-4xl mx-auto w-full">
         <div class="py-8 px-4 md:py-12 md:px-8 border-2 border-molten rounded-xl shadow-xl/20 bg-transparent">
-            <h4 class="font-zalando font-bold text-2xl md:text-2xl text-center mb-8 text-ink">Mes diplômes</h4>
+            <h2 class="font-zalando font-bold text-2xl md:text-2xl text-center mb-8 text-ink">Mes diplômes</h2>
 
             <div class="flex flex-col space-y-6 max-w-3xl mx-auto">
                 <div class="flex items-center gap-4">
@@ -121,7 +121,7 @@
             Les formules
         </RouterLink>
 
-        <RouterLink to="Contact" role="button" aria-label="Accéder au formulaire de contact"
+        <RouterLink to="/Contact" role="button" aria-label="Accéder au formulaire de contact"
             class="inline-block bg-transparent border-3 border-molten text-ink font-zalando px-8 py-3 rounded-xl font-medium text-xl shadow-xl/20 md:px-7 md:py-4 md:text-2xl transform hover:scale-110 transition">
             Me contacter
         </RouterLink>

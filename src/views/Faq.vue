@@ -36,7 +36,7 @@
                         Vous ne trouvez pas de réponse à votre question ?
                     </p>
                     <RouterLink
-                        to="/contact"
+                        to="/Contact"
                         class="block w-fit mx-auto bg-molten text-ink font-zalando px-3 py-2 rounded-xl font-medium text-lg shadow-xl/20 md:px-4 md:py-3 md:text-xl transform hover:scale-110 transition"
                     >
                         Me contacter

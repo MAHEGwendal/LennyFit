@@ -15,7 +15,7 @@
                 <p>
                     Pour en savoir plus sur qui nous sommes, comment nous contacter et comment nous traitons vos
                     données personnelles, consultez notre
-                    <RouterLink to="/Confidentialite" class="underline hover:text-molten">
+                    <RouterLink to="/Politique-Confidentialites" class="underline hover:text-molten">
                         politique de confidentialité
                     </RouterLink>.
                 </p>

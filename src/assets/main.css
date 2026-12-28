@@ -1,11 +1,13 @@
 @font-face {
   font-family: KronaOne;
   src: url("../assets/fonts/KronaOne-Regular.ttf");
+  font-display: swap;
 }
 
 @font-face {
   font-family: Zalando;
   src: url("../assets/fonts/ZalandoSansSemiExpanded-VariableFont_wght.ttf");
+  font-display: swap;
 }
 
 @import "tailwindcss";

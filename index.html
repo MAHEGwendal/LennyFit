@@ -2,41 +2,72 @@
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" sizes="192x192" href="https://www.lennyfit.fr/logos/Logo_ico_NO.png" />
-    <link rel="shortcut icon" href="https://www.lennyfit.fr/logos/Logo_ico_NO.png" />
-
-    <link rel="apple-touch-icon" sizes="180x180" href="https://www.lennyfit.fr/logos/Logo_ico_NO.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/logos/favicon.png" />
+    <link rel="apple-touch-icon" href="/logos/favicon.png" />
 
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow" />
-
-    <title>LennyFit | Coach Sportif Personnel à Nantes & En Ligne</title>
-
-    <meta
-      name="description"
-      content="Atteignez vos objectifs avec LennyFit, coach sportif à Nantes. Coaching individuel personnalisé en présentiel ou programme 100% en ligne pour des résultats durables !"
-    />
-
+    <!--seo-->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.lennyfit.fr/" />
-    <meta
-      property="og:title"
-      content="LennyFit | Coach Sportif Personnel à Nantes & En Ligne"
-    />
-    <meta
-      property="og:description"
-      content="Coaching sportif individuel et personnalisé en présentiel à Nantes ou 100% en ligne. Dépassez vos limites, atteignez vos objectifs !"
-    />
-    <meta
-      property="og:image"
-      content="https://www.lennyfit.fr/hero/hero0.webp"
-    />
-    <link rel="canonical" href="https://www.lennyfit.fr/" />
+    <meta property="og:site_name" content="LennyFit" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content="https://www.lennyfit.fr/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://www.lennyfit.fr/#business",
+        "name": "LennyFit",
+        "description": "Coach sportif à Nantes et en ligne : suivi individuel et personnalisé.",
+        "url": "https://www.lennyfit.fr/",
+        "image": "https://www.lennyfit.fr/og-image.jpg",
+        "logo": "https://www.lennyfit.fr/logos/favicon.png",
+        "telephone": "+33651316024",
+        "email": "lennybrieypro@gmail.com",
+        "priceRange": "50 € - 600 €",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "19 Avenue Condorcet",
+          "postalCode": "44800",
+          "addressLocality": "Saint-Herblain",
+          "addressCountry": "FR"
+        },
+        "areaServed": ["Nantes", "Saint-Herblain", "Orvault"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Thursday"],
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Wednesday",
+            "opens": "08:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "Lenny Briey",
+          "jobTitle": "Coach sportif",
+          "url": "https://www.lennyfit.fr/Presentation"
+        },
+        "sameAs": ["https://www.instagram.com/lenny.briey/"]
+      }
+    </script>
   </head>
   <body class="bg-moon text-ink antialiased">
-    <div id="app"></div>
+    <div id="app"><!--app--></div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

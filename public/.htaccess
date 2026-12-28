@@ -1,9 +1,25 @@
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
 
-  RewriteCond %{REQUEST_FILENAME} -f [OR]
-  RewriteCond %{REQUEST_FILENAME} -d
-  RewriteRule ^ - [L]
-  RewriteRule ^ index.html [L]
+  RewriteCond %{HTTP_HOST} ^lennyfit\.fr$ [NC]
+  RewriteRule ^(.*)$ https://www.lennyfit.fr/$1 [R=301,L]
+
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  RewriteRule ^(?!Presentation$)(?i:presentation)$ /Presentation [R=301,L]
+  RewriteRule ^(?!Propositions$)(?i:propositions)$ /Propositions [R=301,L]
+  RewriteRule ^(?!Formules$)(?i:formules)$ /Formules [R=301,L]
+  RewriteRule ^(?!Contact$)(?i:contact)$ /Contact [R=301,L]
+  RewriteRule ^(?!FAQ$)(?i:faq)$ /FAQ [R=301,L]
+  RewriteRule ^(?!Cookies$)(?i:cookies)$ /Cookies [R=301,L]
+  RewriteRule ^(?!Mentions-Legales$)(?i:mentions-legales)$ /Mentions-Legales [R=301,L]
+  RewriteRule ^(?!Politique-Confidentialites$)(?i:politique-confidentialites)$ /Politique-Confidentialites [R=301,L]
+  RewriteRule ^(?i:confidentialite)$ /Politique-Confidentialites [R=301,L]
+
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^([^.]+)$ $1.html [L]
 </IfModule>

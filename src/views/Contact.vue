@@ -9,7 +9,7 @@
 
         <div class="relative z-10 flex flex-col items-center mx-auto w-full space-y-6">
             <h1 class="font-krona text-4xl md:text-5xl font-medium leading-snug text-icemint">
-                Contacter votre futur <span class="text-molten">coach</span>
+                Contactez votre futur <span class="text-molten">coach</span> sportif à <span class="text-molten">Nantes</span>
             </h1>
         </div>
     </section>
@@ -51,10 +51,10 @@
                     <img src="/icon/Clock.svg" alt="" class="w-8 h-8 md:w-10 md:h-10 shrink-0 mt-1" loading="lazy"
                         aria-hidden="true" />
                     <div class="w-full">
-                        <h4
+                        <h2
                             class="font-zalando font-bold text-lg md:text-xl text-ink underline underline-offset-4 mb-3">
                             Horaires de disponibilités
-                        </h4>
+                        </h2>
                         <ul class="font-zalando text-base md:text-lg text-ink/90 space-y-1.5 max-w-md">
                             <li class="flex justify-between"><span>Mardi :</span> <span class="font-semibold">08:00 -
                                     17:00</span></li>
