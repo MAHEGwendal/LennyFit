@@ -3,7 +3,7 @@
         aria-label="Barre de navigation">
         <div class="w-full mx-auto px-4 py-3 lg:px-6 xl:px-8 lg:py-4 flex items-center justify-between gap-4">
             <router-link to="/" class="tracking-tighter shrink-0">
-                <img src="/logos/Logo_secondaire_NO.svg" alt="Logo LennyFit" class="w-40 md:w-48 lg:w-70 h-auto ">
+                <img src="/logos/Logo_secondaire_NO.svg" width="2998" height="624" alt="Logo LennyFit" class="w-40 md:w-48 lg:w-70 h-auto ">
             </router-link>
             <div class="hidden lg:flex items-center space-x-2 xl:space-x-6">
                 <router-link v-for="link in navLinks" :key="link.name" :to="link.to" class="font-zalando font-medium text-lg xl:text-2xl text-gray-700 

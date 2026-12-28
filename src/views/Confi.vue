@@ -223,7 +223,7 @@
                         Si vous refusez, les avis ne s'affichent pas, mais le reste du site fonctionne normalement.
                         Votre choix est conservé 12 mois. Vous pouvez le modifier ou le retirer à tout moment, aussi
                         simplement que vous l'avez donné, depuis la page
-                        <RouterLink to="/cookies"
+                        <RouterLink to="/Cookies"
                             class="text-molten underline hover:text-molten/80 transition-colors">
                             Déclaration relative aux cookies
                         </RouterLink>,

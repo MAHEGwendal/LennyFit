@@ -1,11 +1,15 @@
 import './assets/main.css'
 
-import { createApp } from 'vue'
+import { createApp, createSSRApp } from 'vue'
 import App from './App.vue'
 import router from './router'
 
-const app = createApp(App)
+const app = import.meta.env.DEV ? createApp(App) : createSSRApp(App)
+
+router.afterEach((to) => {
+  document.title = to.meta.title
+})
 
 app.use(router)
 
-app.mount('#app')
+router.isReady().then(() => app.mount('#app'))

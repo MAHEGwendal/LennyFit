@@ -18,7 +18,7 @@
 
       <div v-for="categorie in categories" :key="categorie.title"
         class="flex-1 flex flex-col rounded-2xl shadow-xl/30 py-8 px-4 border-2 border-black/10">
-        <h3 class="font-krona text-2xl lg:text-4xl mb-5 text-ink text-center">{{ categorie.title }}</h3>
+        <h2 class="font-krona text-2xl lg:text-4xl mb-5 text-ink text-center">{{ categorie.title }}</h2>
         <p class="font-zalando text-md mb-8 lg:px-30 text-ink text-center">{{ categorie.description }}</p>
 
         <div class="space-y-6">
@@ -27,7 +27,7 @@
             :class="service.globalIndex % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'">
 
             <div class="flex-1 flex flex-col text-left space-y-2 p-5 min-w-0">
-              <h4 class="font-zalando font-medium text-lg lg:text-3xl text-ink leading-tight">{{ service.title }}</h4>
+              <h3 class="font-zalando font-medium text-lg lg:text-3xl text-ink leading-tight">{{ service.title }}</h3>
               <p class="font-zalando text-sm lg:text-lg text-ink/90 leading-relaxed">{{ service.description }}</p>
             </div>
 
@@ -46,8 +46,8 @@
 
   <div class="px-4 py-8 md:py-12 max-w-4xl mx-auto w-full">
     <div class="py-8 px-4 md:py-12 md:px-8 rounded-xl shadow-xl/30 bg-transparent">
-      <h4 class="font-zalando font-bold text-2xl md:text-3xl text-center mb-5 text-ink"> Prêt à passer au niveau
-        supérieur ? </h4>
+      <h2 class="font-zalando font-bold text-2xl md:text-3xl text-center mb-5 text-ink"> Prêt à passer au niveau
+        supérieur ? </h2>
       <p class="font-zalando text-md md:text-3xl text-center mb-8 text-ink">Je suis là pour vous accompagner dans votre
         parcours ! <br />
         À chaque profil correspond une méthode et un rythme. Découvrez mes différentes offres pour trouver

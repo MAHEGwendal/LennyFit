@@ -10,7 +10,7 @@
         <div class="relative z-10 flex flex-col items-center mx-auto w-full space-y-6">
             <div class="w-auto h-auto mb-2 animate-fade-in">
                 <h1 class="w-70 h-auto md:w-100 mb-2">
-                    <img src="/logos/Logo_principal_BV.svg" alt="LennyFit - Coach sportif personnel à Nantes"
+                    <img src="/logos/Logo_principal_BV.svg" width="3076" height="1729" alt="LennyFit - Coach sportif personnel à Nantes"
                         class="w-full h-auto" />
                 </h1>
             </div>
@@ -122,7 +122,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur la perte de poids</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -137,7 +137,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur l'activité physique adaptée</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -152,7 +152,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur le renforcement du corps</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -174,7 +174,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur la prise de masse</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -190,7 +190,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur la callisthénie</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -205,7 +205,7 @@
                                     </p>
                                     <RouterLink to="/Propositions"
                                         class="font-zalando font-semibold text-ink underline hover:text-molten transition-colors w-max text-sm md:text-base">
-                                        En savoir plus
+                                        En savoir plus<span class="sr-only"> sur la préparation aux sports de force</span>
                                     </RouterLink>
                                 </div>
                             </div>
@@ -231,7 +231,7 @@
 
         <div class="px-2 py-5 lg:px-80">
             <div class="py-2 px-1 border-2 border-molten/40 rounded-xl shadow-xl/20">
-                <h3 class="font-krona text-xl text-center lg:text-left lg:px-4 lg:text-2xl">Ils me font confiance</h3>
+                <h2 class="font-krona text-xl text-center lg:text-left lg:px-4 lg:text-2xl">Ils me font confiance</h2>
 
                 <!-- Widget : uniquement si les cookies sont acceptés -->
                 <div v-if="consent === 'accepted'" class="embedsocial-hashtag"
@@ -263,9 +263,6 @@ import { useCookieConsent } from '@/composables/useCookieConsent'
 
 const { consent, load, accept } = useCookieConsent()
 
-// Lit le choix déjà enregistré (le CookieBanner n'est pas forcément monté avant cette page)
-load()
-
 const scriptId = 'EmbedSocialHashtagScript'
 
 function loadWidget() {
@@ -278,9 +275,9 @@ function loadWidget() {
     document.head.appendChild(js)
 }
 
-// Chargement initial si le consentement existe déjà
 onMounted(() => {
     if (consent.value === 'accepted') loadWidget()
+    else load()
 })
 
 // Réaction aux changements de choix (bandeau ou lien « Gérer mes cookies »)

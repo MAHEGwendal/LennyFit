@@ -16,7 +16,7 @@
             <p class="text-sm text-ink flex-1">
                 Nous utilisons des services tiers (vidéos YouTube, contenus EmbedSocial) qui peuvent déposer des
                 cookies. Vous pouvez les accepter ou les refuser. Votre choix est modifiable à tout moment.
-                <a href="/cookies" class="underline hover:text-molten">En savoir plus</a>
+                <RouterLink to="/Cookies" class="underline hover:text-molten">En savoir plus</RouterLink>
             </p>
 
             <!-- Boutons -->

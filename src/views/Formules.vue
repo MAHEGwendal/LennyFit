@@ -145,7 +145,7 @@ const prestations = [
 const homeFaq = [
     {
         title: "Questions courantes",
-        question: "Que comprends le coaching en distanciel ?",
+        question: "Que comprend le coaching en distanciel ?",
         answer: "1.Un programme personnalisé selon tes objectifs\n\n 2.Une adaptation et un suivi chaque semaine \n\n 3.Une visio et un bilan à la fin de chaque cycle de 4 semaines\n\n 4.Une progression mesurée grâce à un système d'évaluation\n\n 5.Des explications des méthodes et exercices proposés"
     },
     {

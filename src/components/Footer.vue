@@ -1,7 +1,7 @@
 <template>
   <footer class="w-full bg-ink text-moon py-10 px-6">
     <div class="flex justify-center mb-10">
-      <img src="/logos/Logo_secondaire_BV.svg" class="w-64 md:w-72" alt="Logo Lenny Fit">
+      <img src="/logos/Logo_secondaire_BV.svg" width="2998" height="623" loading="lazy" class="w-64 md:w-72" alt="Logo Lenny Fit">
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-center max-w-7xl mx-auto">
@@ -66,7 +66,7 @@ const navLinks = [
   { name: 'Présentation', href: '/Presentation' },
   { name: 'Détail des propositions', href: '/Propositions' },
   { name: 'Formules', href: '/Formules' },
-  { name: 'FAQ', href: '/Faq' },
+  { name: 'FAQ', href: '/FAQ' },
   { name: 'Contact', href: '/Contact' },
 ]
 </script>
